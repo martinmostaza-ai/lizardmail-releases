@@ -1,3 +1,3 @@
 LizardMail releases
 
-Última de Android: android-v0.16.6 (2026-11-26T19:00:56Z)
+Última de Android: android-v0.16.7 (2026-12-04T12:21:25Z)
